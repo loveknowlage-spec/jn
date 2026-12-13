@@ -1,0 +1,6 @@
+{
+  "name": "Meridian — Personal Productivity & Project Command Center",
+  "description": "A pure-black personal productivity and project management command center backed by Google Drive for projects, tasks, pending work, plans, notes, and one-click Drive folder shortcuts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
